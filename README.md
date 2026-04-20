@@ -171,7 +171,7 @@ This project showcases the application of PySpark in solving real-world problems
 
 ## 👨‍💻 Author
 
-**Name:** *K.Shyam Sailesh*
-**Course:** Big Data Analytics
-**Institution:** Chaitanya Bharathi Institute of Technology
-**Submitted To:** *Yenigalla Pallavi*
+* **Name:** *K.Shyam Sailesh*
+* **Course:** Big Data Analytics
+* **Institution:** Chaitanya Bharathi Institute of Technology
+* **Submitted To:** *Yenigalla Pallavi*
